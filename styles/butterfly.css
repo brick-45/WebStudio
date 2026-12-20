@@ -1,0 +1,24 @@
+
+.butterfly-3{
+    position: absolute;
+    top: 40px;
+    background-color: #fff;
+    border: none;
+}
+
+.butterfly-1{
+    background-color: #fff;
+    border: none;
+    position: relative;
+    bottom: 135px;
+    left: 300px;
+    font-size: 24px;
+}
+
+.butterfly-2{
+    background-color: #fff;
+    border: none;
+    position: absolute;
+    left: 130px;
+    font-size: 22px;
+}
